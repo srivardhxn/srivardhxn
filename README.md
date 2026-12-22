@@ -25,4 +25,4 @@ I build AI-powered and backend systems: retrieval-grounded LLM applications, com
 **Tools:** Git, Docker, Linux, Windows
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/srivardhan-kosuru/) · [Email](srivardhanrock4@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/srivardhan-kosuru/) · [Email](mailto:srivardhanrock4@gmail.com)
